@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/shvaich/MoreMWE?logo=github" alt="GitHub Release">
+  <img src="https://img.shields.io/github/downloads/shvaich/MoreMWE/total?logo=github" alt="GitHub Downloads">
+</p>
+
 **This is an addon mod for [Alexdoru's MWE](https://github.com/Alexdoru/MWE). To use this mod you must have MWE installed.**
 
 ## Usage
